@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery</title>
+    <script language="JavaScript" src="http://www.geoplugin.net/javascript.gp" type="text/javascript"></script>
+    <link rel="stylesheet" href="../home.css">
+    <link rel="stylesheet" href="delivery.css">
+</head>
+<body>
+<header>
+    <div class="logo">Feeding <b style="color: #06C167;">Futures</b></div>
+    <div class="hamburger">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+    </div>
+    <nav class="nav-bar">
+        <ul>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="openmap.html">Map</a></li>
+            <li><a href="deliverymyord.html">My Orders</a></li>
+        </ul>
+    </nav>
+</header>
+
+<script>
+    const hamburger = document.querySelector(".hamburger");
+    hamburger.onclick = function() {
+        const navBar = document.querySelector(".nav-bar");
+        navBar.classList.toggle("active");
+    }
+</script>
+
+<style>
+    .itm {
+        background-color: white;
+        display: grid;
+    }
+    .itm img {
+        width: 400px;
+        height: 400px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    p {
+        text-align: center;
+        font-size: 30px;
+        color: black;
+        margin-top: 50px;
+    }
+    @media (max-width: 767px) {
+        .itm img {
+            width: 350px;
+            height: 350px;
+        }
+    }
+</style>
+
+<h2><center>Welcome [User Name]</center></h2>
+
+<div class="itm">
+    <img src="../img/delivery.gif" alt="Delivery Image" width="400" height="400"> 
+</div>
+
+<div class="get">
+    <a href="deliverymyord.html">My Orders</a>
+</div>
+
+<div class="table-container">
+    <div class="table-wrapper">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Phone Number</th>
+                    <th>Date/Time</th>
+                    <th>Pickup Address</th>
+                    <th>Delivery Address</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Sample static rows for demo purposes -->
+                <tr>
+                    <td data-label="Name">John Doe</td>
+                    <td data-label="Phone Number">123-456-7890</td>
+                    <td data-label="Date/Time">2023-10-15 14:30</td>
+                    <td data-label="Pickup Address">123 Main St, City</td>
+                    <td data-label="Delivery Address">456 Elm St, City</td>
+                    <td data-label="Action">
+                        <button type="button" disabled>Order assigned to you</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Name">Jane Smith</td>
+                    <td data-label="Phone Number">987-654-3210</td>
+                    <td data-label="Date/Time">2023-10-16 11:00</td>
+                    <td data-label="Pickup Address">789 Oak St, City</td>
+                    <td data-label="Delivery Address">321 Pine St, City</td>
+                    <td data-label="Action">
+                        <button type="button" disabled>Order assigned to another delivery person</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
